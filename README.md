@@ -1,6 +1,6 @@
-# Shim: Alt+Tab for Mac and 10 more Mac essentials
+# Shim: Alt+Tab for Mac and 9 more Mac essentials
 
-Shim is 11 Mac essentials in one small native app, formerly called **alt-tabr**. It starts with a Command+Tab window switcher that shows every window, minimized ones included, and adds browser tab switching, window snapping, lid-closed awake, external mouse fixes and an instant Caps Lock. Turn on only the tools you want.
+Shim is 10 Mac essentials in one small native app, formerly called **alt-tabr**. It starts with a Command+Tab window switcher that shows every window, minimized ones included, and adds browser tab switching, window snapping, lid-closed awake, external mouse fixes and an instant Caps Lock. Turn on only the tools you want.
 
 It uses 23 MB of memory at idle (under 40 MB while switching), never asks to record your screen, and has no account and no tracking.
 
@@ -14,17 +14,17 @@ brew install --cask nima9/tap/shim
 
 ## What's in it
 
-1. **Window switcher:** Command+Tab shows every window, minimized ones included, not just every app.
-2. **Browser tab switcher:** Command+` jumps between tabs in Safari, Chrome, Arc, Firefox and more.
-3. **Window snapping:** fill the screen, or split windows into halves and thirds.
-4. **Lid-closed awake:** keep a MacBook running with the lid shut.
-5. **Sleep:** turns Bluetooth, Wi-Fi and AirDrop off while your Mac sleeps.
-6. **Mouse fixes:** reverse an external mouse's scrolling without flipping your trackpad, and turn off acceleration.
-7. **Instant Caps Lock:** removes the macOS delay, so a quick tap works.
-8. **Color picker:** grab any color on screen.
-9. **Camera mirror:** check your face before a call.
-10. **Clean Keyboard:** lock the keys while you wipe them.
-11. **Nuke All:** force-quit a list of apps and their background helpers with one button.
+- **Window switcher:** Command+Tab shows every window, minimized ones included, not just every app.
+- **Browser tab switcher:** Command+` jumps between tabs in Safari, Chrome, Arc, Firefox and more.
+- **Window snapping:** fill the screen, or split windows into halves and thirds.
+- **Lid-closed awake:** keep a MacBook running with the lid shut.
+- **Sleep:** turns Bluetooth, Wi-Fi and AirDrop off while your Mac sleeps.
+- **Mouse fixes:** reverse an external mouse's scrolling without flipping your trackpad, and turn off acceleration.
+- **Instant Caps Lock:** removes the macOS delay, so a quick tap works.
+- **Color picker:** grab any color on screen.
+- **Camera mirror:** check your face before a call.
+- **Clean Keyboard:** lock the keys while you wipe them.
+- **Nuke All:** force-quit a list of apps and their background helpers with one button.
 
 It also adds clipboard history and a one-click emoji picker. Each tool turns on or off on its own in Settings.
 
